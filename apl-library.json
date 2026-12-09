@@ -1,20 +1,20 @@
 {
-  "name": "beaglemind_cli",
-  "package": "beaglemind-cli",
-  "version": "1.0.0",
-  "title": "مكتبة beaglemind_cli — مكتبة src للغة APL للغة APL",
-  "description": "مكتبة src للغة APL. كلمات عربية للغة APL تلف حزمة src.",
-  "entry": "beaglemind_cli_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "beaglemind-cli"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "beaglemind_cli"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-beaglemind_cli"
+ "name": "beaglemind_cli",
+ "package": "beaglemind-cli",
+ "version": "1.0.0",
+ "title": "مكتبة beaglemind_cli للغة APL",
+ "description": "مكتبة src للغة APL. كلمات عربية للغة APL تلف حزمة src.",
+ "entry": "beaglemind_cli_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "beaglemind-cli"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "beaglemind_cli"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-beaglemind_cli"
 }
